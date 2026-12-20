@@ -3,38 +3,73 @@
 <html>
 <head>
     <title>Attari Classes CI/CD Demo</title>
+
     <style>
         body {
             font-family: Arial, sans-serif;
             text-align: center;
-            margin-top: 50px;
-            background-color: #f4f7fb;
+            margin: 0;
+            padding: 50px 20px;
+            background-color: #f3f6fa;
+            color: #1b2b45;
+        }
+
+        h1 {
+            font-size: 34px;
+            color: #142b49;
+        }
+
+        h2 {
+            font-size: 20px;
+            color: #52677e;
         }
 
         .classroom-image {
-            width: 80%;
-            max-width: 700px;
-            height: auto;
-            border-radius: 12px;
-            margin-top: 20px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            width: 85%;
+            max-width: 950px;
+            height: 450px;
+            object-fit: cover;
+            border-radius: 18px;
+            margin: 25px auto;
+            display: block;
+            border: 5px solid white;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.18);
+        }
+
+        p {
+            font-size: 18px;
+            color: #52677e;
+        }
+
+        @media (max-width: 600px) {
+            .classroom-image {
+                height: 260px;
+                width: 95%;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
         }
     </style>
 </head>
 
 <body>
 
-    <h1>Attari Classes CI/CD Demo - New Version 2</h1>
+    <h1>Attari Classes CI/CD Demo - Version 2</h1>
 
-    <h2>GitHub → CodePipeline → CodeBuild → S3</h2>
+    <h2>GitHub - CodePipeline - CodeBuild → S3</h2>
 
+    <!-- Professional Classroom Image -->
     <img
-        src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1000"
-        alt="Students studying in a classroom"
+        src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1400"
+        alt="Beautiful modern educational classroom"
         class="classroom-image"
     >
 
-    <p>This website is deployed automatically using AWS CI/CD.</p>
+    <p>
+        This website is deployed automatically using AWS CI/CD.
+    </p>
 
 </body>
 </html>
